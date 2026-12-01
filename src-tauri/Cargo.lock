@@ -3382,7 +3382,7 @@ checksum = "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba"
 
 [[package]]
 name = "showbook"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "base64 0.23.1",
  "serde",
@@ -3404,7 +3404,7 @@ dependencies = [
 
 [[package]]
 name = "showbook-aw"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "hex",
  "openrcs-awj",
@@ -3419,7 +3419,7 @@ dependencies = [
 
 [[package]]
 name = "showbook-companion"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "flate2",
  "hex",
@@ -3432,7 +3432,7 @@ dependencies = [
 
 [[package]]
 name = "showbook-convert"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "serde",
  "serde_json",
@@ -3444,7 +3444,7 @@ dependencies = [
 
 [[package]]
 name = "showbook-em"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "flate2",
  "hex",
@@ -3461,7 +3461,7 @@ dependencies = [
 
 [[package]]
 name = "showbook-library"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "base64 0.23.1",
  "flate2",
@@ -3480,7 +3480,7 @@ dependencies = [
 
 [[package]]
 name = "showbook-model"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "chrono",
  "serde",
@@ -3490,7 +3490,7 @@ dependencies = [
 
 [[package]]
 name = "showbook-wasm"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "getrandom 0.4.3",
  "hex",
