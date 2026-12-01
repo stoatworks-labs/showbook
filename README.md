@@ -39,14 +39,14 @@ event in Showbook, which is why the History tab at the end has three real versio
 
 ## Download
 
-**[v0.2.0](https://github.com/stoatworks-labs/showbook/releases/tag/v0.2.0)** — prebuilt for macOS, Windows and Linux. Pick your platform:
+**[v0.2.1](https://github.com/stoatworks-labs/showbook/releases/tag/v0.2.1)** — prebuilt for macOS, Windows and Linux. Pick your platform:
 
 <details>
 <summary><b>macOS</b> — Universal (Apple Silicon + Intel)</summary>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| Universal (Apple Silicon + Intel) · .dmg disk image | [`Showbook_0.2.0_universal.dmg`](https://github.com/stoatworks-labs/showbook/releases/download/v0.2.0/Showbook_0.2.0_universal.dmg) | 12 MB |
+| Universal (Apple Silicon + Intel) · .dmg disk image | [`Showbook_0.2.1_universal.dmg`](https://github.com/stoatworks-labs/showbook/releases/download/v0.2.1/Showbook_0.2.1_universal.dmg) | 12 MB |
 
 </details>
 
@@ -55,7 +55,7 @@ event in Showbook, which is why the History tab at the end has three real versio
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .exe installer | [`Showbook_0.2.0_x64-setup.exe`](https://github.com/stoatworks-labs/showbook/releases/download/v0.2.0/Showbook_0.2.0_x64-setup.exe) | 4.8 MB |
+| x64 · .exe installer | [`Showbook_0.2.1_x64-setup.exe`](https://github.com/stoatworks-labs/showbook/releases/download/v0.2.1/Showbook_0.2.1_x64-setup.exe) | 5.0 MB |
 
 </details>
 
@@ -64,14 +64,14 @@ event in Showbook, which is why the History tab at the end has three real versio
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .deb package (Debian/Ubuntu) | [`Showbook_0.2.0_amd64.deb`](https://github.com/stoatworks-labs/showbook/releases/download/v0.2.0/Showbook_0.2.0_amd64.deb) | 7.0 MB |
-| x64 · .rpm package (Fedora/RHEL) | [`Showbook-0.2.0-1.x86_64.rpm`](https://github.com/stoatworks-labs/showbook/releases/download/v0.2.0/Showbook-0.2.0-1.x86_64.rpm) | 7.0 MB |
+| x64 · .deb package (Debian/Ubuntu) | [`Showbook_0.2.1_amd64.deb`](https://github.com/stoatworks-labs/showbook/releases/download/v0.2.1/Showbook_0.2.1_amd64.deb) | 7.3 MB |
+| x64 · .rpm package (Fedora/RHEL) | [`Showbook-0.2.1-1.x86_64.rpm`](https://github.com/stoatworks-labs/showbook/releases/download/v0.2.1/Showbook-0.2.1-1.x86_64.rpm) | 7.3 MB |
 
 </details>
 
 Also in this release:
 
-- [`Showbook_0.2.0_universal.app.tar.gz`](https://github.com/stoatworks-labs/showbook/releases/download/v0.2.0/Showbook_0.2.0_universal.app.tar.gz) — macOS app bundle (updater archive; the .dmg is the install), 12 MB
+- [`Showbook_0.2.1_universal.app.tar.gz`](https://github.com/stoatworks-labs/showbook/releases/download/v0.2.1/Showbook_0.2.1_universal.app.tar.gz) — macOS app bundle (updater archive; the .dmg is the install), 12 MB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/showbook/releases](https://github.com/stoatworks-labs/showbook/releases).
 
