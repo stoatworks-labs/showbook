@@ -1,6 +1,6 @@
 [package]
 name = "showbook"
-version = "0.2.1"
+version = "0.2.2"
 description = "Show file library and documentation generator for video switchers"
 authors = ["Allan Sargeant"]
 edition = "2021"
@@ -25,7 +25,7 @@ members = [
 ]
 
 [workspace.package]
-version = "0.2.1"
+version = "0.2.2"
 edition = "2021"
 license = "MIT"
 authors = ["Allan Sargeant"]
