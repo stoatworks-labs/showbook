@@ -320,6 +320,9 @@ and its address:
   (the simulators use 3000, 3010 and 3021). AWJ is assumed on port 10606 of the same
   host.
 
+On a Mac, Showbook asks for local network access when you add your first device. If you said no,
+turn it back on in **System Settings → Privacy & Security → Local Network**.
+
 **Probe** asks the device who it is and shows the answer.
 
 **Pull the show from the device** reads the running configuration into a new show, or

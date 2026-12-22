@@ -45,6 +45,7 @@ src/lib/doc/render-pdf.ts    pdf-lib renderer; render-html.ts writes one self-co
 src/lib/glossary.ts          the glossary chapter
 src/lib/patterns.ts          test patterns on a canvas
 src-tauri/src/lib.rs         Tauri commands: library, import, devices, convert, companion, sync
+src-tauri/crates/permissions        vendored from av-launcher: the macOS permission check at launch. Don't edit here.
 src-tauri/crates/showbook-model     Show, diff, summary, ids
 src-tauri/crates/showbook-em        cards.rs (type codes), settings.rs (XML → Show), presets.rs, archive.rs, jsonrpc.rs, live.rs
 src-tauri/crates/showbook-aw        store.rs (LivePremier JSON → Show), store_mng.rs (Midra/Alta), device.rs, awj.rs, awc.rs

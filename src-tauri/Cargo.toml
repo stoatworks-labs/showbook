@@ -14,6 +14,7 @@ crate-type = ["staticlib", "cdylib", "rlib"]
 
 [workspace]
 members = [
+  "crates/permissions",
   "crates/showbook-model",
   "crates/showbook-em",
   "crates/showbook-aw",
@@ -42,6 +43,7 @@ chrono = { version = "0.4", features = ["serde"] }
 tauri-build = { version = "2", features = [] }
 
 [dependencies]
+permissions = { path = "crates/permissions" }
 showbook-model = { path = "crates/showbook-model" }
 showbook-em = { path = "crates/showbook-em" }
 showbook-aw = { path = "crates/showbook-aw" }

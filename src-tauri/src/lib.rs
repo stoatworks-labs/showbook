@@ -47,8 +47,21 @@ fn settings_get(state: State<AppState>) -> CmdResult<Settings> {
     Ok(state.settings.lock().map_err(err)?.clone())
 }
 
+/// Only the live connection needs the network, so ask once a device is saved,
+/// not on a first launch that may only ever open files.
+fn check_local_network(settings: &Settings) {
+    static ASKED: std::sync::Once = std::sync::Once::new();
+    if settings.devices.is_empty() {
+        return;
+    }
+    ASKED.call_once(|| {
+        permissions::check_at_launch(&[permissions::Request::new(permissions::Permission::LocalNetwork, "Without it, Showbook cannot reach a switcher to pull, push or recall a show.")]);
+    });
+}
+
 #[tauri::command]
 fn settings_set(state: State<AppState>, settings: Settings) -> CmdResult<Settings> {
+    check_local_network(&settings);
     settings.save(&state.config_dir).map_err(err)?;
     *state.settings.lock().map_err(err)? = settings.clone();
     Ok(settings)
@@ -745,6 +758,7 @@ pub fn run() {
             std::fs::create_dir_all(&config_dir).ok();
             let default_library = app.path().document_dir().map(|d| d.join("Showbook")).unwrap_or_else(|_| config_dir.join("library"));
             let settings = Settings::load(&config_dir, &default_library);
+            check_local_network(&settings);
             app.manage(AppState { settings: Mutex::new(settings), config_dir, pending_auth: Mutex::new(None) });
             Ok(())
         })
